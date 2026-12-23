@@ -5,7 +5,7 @@ import path from "path"
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/pixelflow/',
+  base: process.env.VERCEL === '1' ? '/' : '/pixelflow/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
